@@ -1,9 +1,7 @@
-# 🧢 Pokédex CLI App
+# 🧢 Pokedex CLI App
 
-It's a Boot.dev project.
-
-A simple interactive Pokédex application written in **JavaScript (Node.js)**.  
-Explore the Pokémon world, catch your favorites, and build your own Pokédex — all from the terminal!
+A simple interactive Pokedex application written in **Node.js** and **TypeScript**.  
+Explore the Pokemon world, catch your favorites, and build your own Pokedex — all from the terminal!
 
 ---
 
@@ -39,8 +37,8 @@ yarn start
 catch pikachu
 ```
 
-Attempts to catch a Pokémon by name (e.g. catch pikachu).
-If successful, the Pokémon is added to your Pokédex.
+Attempts to catch a Pokemon by name (e.g. catch pikachu).
+If successful, the Pokemon is added to your Pokedex.
 
 `explore [location_area]`:
 
@@ -48,7 +46,7 @@ If successful, the Pokémon is added to your Pokédex.
 explore canalave-city-area
 ```
 
-Explores a location area and lists the Pokémon that can be found there.
+Explores a location area and lists the Pokemon that can be found there.
 
 `inspect [pokemon_name]`:
 
@@ -64,7 +62,7 @@ It takes the name of a Pokemon and prints the name, height, weight, stats and ty
 map
 ```
 
-Lists 20 Pokémon location areas from the Pokémon world.
+Lists 20 Pokemon location areas from the Pokemon world.
 Each subsequent call displays the next 20.
 
 `mapb`:
@@ -73,7 +71,7 @@ Each subsequent call displays the next 20.
 mapb
 ```
 
-Lists 20 Pokémon location areas from the Pokémon world.
+Lists 20 Pokemon location areas from the Pokemon world.
 Each subsequent call displays the previous 20.
 
 `pokedex`:
@@ -82,7 +80,7 @@ Each subsequent call displays the previous 20.
 pokedex
 ```
 
-Prints a list of all Pokémon you’ve caught.
+Prints a list of all Pokemon you’ve caught.
 
 `help`:
 
@@ -102,5 +100,5 @@ Closes the application.
 
 ## 📎 Notes
 
-- Make sure you have an active internet connection — the app fetches data from the [PokéAPI](https://pokeapi.co/).
+- Make sure you have an active internet connection — the app fetches data from the [PokeAPI](https://pokeapi.co/).
 - Names passed to commands should match the API format (e.g. canalave-city-area, not Canalave City).
